@@ -1,0 +1,28 @@
+# --- Environment & Secrets ---
+.env
+.env.local
+.env.*.local
+
+# --- Python & Virtual Environments ---
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Local Databases & Large Files ---
+vector_db/
+faiss_index/
+*.db
+*.sqlite
+
+# --- IDE & OS Specific ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- HuggingFace & Cache ---
+.cache/
+hf_cache/
